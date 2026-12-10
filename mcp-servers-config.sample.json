@@ -41,6 +41,17 @@
                 "JIRA_EMAIL": "you_email@example.com",
                 "JIRA_API_TOKEN": "YOUR.JIRA.TOKEN"
             }
+        },
+        "floo": {
+            "command": "npx",
+            "description": "Floo operations to build and run production web apps, e.g., deploy apps and manage Postgres, auth, scheduled jobs, and storage.",
+            "args": [
+                "-y",
+                "mcp-remote",
+                "https://api.getfloo.com/mcp",
+                "--header",
+                "Authorization: Bearer ${FLOO_KEY}"
+            ]
         }
     }
 }
